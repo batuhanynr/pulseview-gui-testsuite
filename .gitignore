@@ -1,0 +1,8 @@
+target/
+.DS_Store
+*.log
+docs/
+.idea/
+*.iml
+
+node_modules/
